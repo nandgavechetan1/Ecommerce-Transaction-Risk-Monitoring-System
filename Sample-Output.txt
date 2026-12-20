@@ -1,0 +1,37 @@
+Rejected records: 0
+
+===== ALL TRANSACTIONS =====
+ID         Amount       Status     Score    Risk      
+TX101      2500         SUCCESS    0        LOW       
+TX102      15000        FAILED     5        HIGH      
+TX103      12000        SUCCESS    3        MEDIUM    
+TX104      800          FAILED     2        MEDIUM    
+TX105      10000        SUCCESS    4        HIGH      
+TX106      500          PENDING    1        LOW       
+TX107      7500         SUCCESS    0        LOW       
+TX108      20000        FAILED     4        HIGH      
+
+===== HIGH RISK TRANSACTIONS =====
+TX102 - Score: 5
+TX105 - Score: 4
+TX108 - Score: 4
+
+===== BUSINESS SUMMARY =====
+Total Transactions: 8
+Successful: 4
+Failed: 3
+Pending: 1
+Successful Payment Value: INR 32000.0
+Success Rate: 50.0%
+LOW: 3
+MEDIUM: 2
+HIGH: 3
+Highest Transaction: TX108 - INR 20000
+
+Enter Transaction ID (or exit): TX108
+Transaction Found!
+ID: TX108
+Amount: 20000
+Status: FAILED
+Score: 4
+Risk: HIGH
