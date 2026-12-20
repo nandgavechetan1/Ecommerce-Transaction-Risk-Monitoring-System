@@ -10,7 +10,7 @@ public class Main {
 
         
         ArrayList<Transaction> list =
-            DataLoader.loadData("data/transactions.csv");
+            DataLoader.loadData("data/bad_transactions.csv");
 
         if (list.isEmpty()) {
             System.out.println("No transactions found!");

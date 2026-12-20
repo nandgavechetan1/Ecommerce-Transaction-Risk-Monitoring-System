@@ -1,0 +1,40 @@
+Rejected records: 9
+TX101,99999,FAILED,5,NEW -> Duplicate ID
+,3000,SUCCESS,0,KNOWN -> Invalid values
+TX109,-500,SUCCESS,0,KNOWN -> Invalid values
+TX110,abc,SUCCESS,0,KNOWN -> For input string: "abc"
+TX111,1000,SUCCESS,-1,KNOWN -> Invalid values
+TX112,1000,SUCCESS,2.5,KNOWN -> For input string: "2.5"
+TX113,1000,DONE,0,KNOWN -> Invalid status
+TX114,1000,SUCCESS,0,UNKNOWN -> Invalid device
+TX115,1000,SUCCESS,, -> Index 3 out of bounds for length 3
+
+===== ALL TRANSACTIONS =====
+ID         Amount       Status     Score    Risk      
+TX101      2500         SUCCESS    0        LOW       
+TX102      15000        FAILED     5        HIGH      
+TX103      12000        SUCCESS    3        MEDIUM    
+TX104      800          FAILED     2        MEDIUM    
+TX105      10000        SUCCESS    4        HIGH      
+TX106      500          PENDING    1        LOW       
+TX107      7500         SUCCESS    0        LOW       
+TX108      20000        FAILED     4        HIGH      
+
+===== HIGH RISK TRANSACTIONS =====
+TX102 - Score: 5
+TX105 - Score: 4
+TX108 - Score: 4
+
+===== BUSINESS SUMMARY =====
+Total Transactions: 8
+Successful: 4
+Failed: 3
+Pending: 1
+Successful Payment Value: INR 32000.0
+Success Rate: 50.0%
+LOW: 3
+MEDIUM: 2
+HIGH: 3
+Highest Transaction: TX108 - INR 20000
+
+Enter Transaction ID (or exit): 
